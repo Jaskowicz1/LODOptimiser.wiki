@@ -10,7 +10,7 @@ Now that you know how to open the tool, lets get on to using it. With the LOD Op
 
 ![image](https://github.com/user-attachments/assets/3cca0ae1-4dc4-47c7-9213-acac209f14a0)
 
-**_NOTE: You can use Skeletal Meshes and Cloth Assets as well, I am using Static Meshes here as a reference._**
+**_NOTE: You can use Skeletal Meshes too (NOT Cloth Assets), I am using Static Meshes here as a reference._**
 
 Then, navigate back to the LOD Optimiser tool and you should see that there are meshes selected and the Apply button is no longer grey.
 
