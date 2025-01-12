@@ -23,4 +23,4 @@ If you didn't import any LODs with your models, you can make some! They won't be
 
 ***
 
-Now you're ready to go! The LOD optimiser tool will naturally limit the min LOD level it will set on a model to the max amount of LODs that model has, so you never need to worry about it going overboard or selecting a few at a time just to get the max LOD right. 
+Now you're ready to go!
