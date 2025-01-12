@@ -20,6 +20,13 @@ Now, set the minimum LOD that you want a Model to use for each certain quality l
 
 Now, hit Apply, and you'll see all the meshes have now been updated!
 
-**_NOTE: The LOD Optimiser tool will limit itself (per mesh) to the number of LODs specified by a mesh. For example, if you have one mesh that has 2 LODs and one mesh that has 4 LODs, you can still set the Low Quality's Min LOD to be 4, and the mesh with 2 LODs will have it set to 2 instead of 4. You don't need to worry about applying in several batches for meshes that don't have the same number of LODs_**
+**_NOTE: The LOD Optimiser tool will limit itself (per mesh) to the number of LODs specified by a mesh. For example, if you have one mesh that has 2 LODs and one mesh that has 4 LODs, you can still set the Low Quality's Min LOD to be 4, and the mesh with 2 LODs will have it set to 2 instead of 4. You don't need to worry about applying in several batches for meshes that don't have the same number of LODs. This is shown below._**
 
 ![image](https://github.com/user-attachments/assets/0f082ec0-c011-41bf-bd38-79adf69d88e2)
+![image](https://github.com/user-attachments/assets/26b178f6-78b9-4774-a01b-05d3fb575ee6)
+
+## Viewing LODs per Quality Level
+
+One thing you may notice is that, if you're using the Mesh LOD Colouration mode, when changing your Scalability settings, your LODs aren't changing. This is because Epic made it so Unreal doesn't use the Quality Level for Static Meshes with the Scalability settings (For reasons unbeknownst to me). You have to manually call `r.StaticMesh.MinLodQualityLevel <0/1/2/3/4>` if you wish to view it correctly.
+
+You will also need to set this up via some form of settings, or, add it to your `DefaultScalability.ini` file (setting it in your `DefaultScalability.ini` file will allow you to easily preview changes in-editor when changing scalability).
