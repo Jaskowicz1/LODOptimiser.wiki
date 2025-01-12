@@ -8,7 +8,7 @@ You can also enable the Skeletal Mesh one below if you wish, like so:
 
 ![image](https://github.com/user-attachments/assets/1cbd72ef-8b33-41a3-8295-072854eeaaea)
 
-**_NOTE: The tool will still work without, however, you will never see the effects in-game without this ticked._**
+**_NOTE: The tool does not support Cloth Assets at this time._**
 
 Next, make sure the models you're going to be using have LODs. You can do this by opening up the model and seeing the `Number of LODs` on the right under `LOD Settings`.
 
