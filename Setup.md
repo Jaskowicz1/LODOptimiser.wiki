@@ -16,7 +16,7 @@ Next, make sure the models you're going to be using have LODs. You can do this b
 
 ***
 
-### OPTIONAL
+### Creating LODs - Optional
 
 If you didn't import any LODs with your models, you can make some! They won't be the best looking LODs you've seen, but it works. If you wish to do so, increase the `Number of LODs` to whatever you desire. Then use the LOD Picker to select the LOD you wish to change and then use the Reduction Settings to change the percentage of triangles your model should have for that LOD.
 
