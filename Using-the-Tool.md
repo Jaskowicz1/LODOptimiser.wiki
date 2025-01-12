@@ -30,3 +30,5 @@ Now, hit Apply, and you'll see all the meshes have now been updated!
 One thing you may notice is that, if you're using the Mesh LOD Colouration mode, when changing your Scalability settings, your LODs aren't changing. This is because Epic made it so Unreal doesn't use the Quality Level for Static Meshes with the Scalability settings (For reasons unbeknownst to me). You have to manually call `r.StaticMesh.MinLodQualityLevel <0/1/2/3/4>` if you wish to view it correctly.
 
 You will also need to set this up via some form of settings, or, add it to your `DefaultScalability.ini` file (setting it in your `DefaultScalability.ini` file will allow you to easily preview changes in-editor when changing scalability).
+
+Every time you make a change to a mesh with this tool, you will need to re-run the command again (if you set this via `DefaultScalability.ini`, just change your quality level to something else then back to what it was).
